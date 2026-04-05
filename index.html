@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMIÈRE — Beauty Salon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="#">LUMIÈRE</a>
+      <nav class="nav">
+        <a href="#concept">Concept</a>
+        <a href="#menu">Menu</a>
+        <a href="#voice">Voice</a>
+        <a href="#access">Access</a>
+        <a href="#reserve" class="nav-reserve">予約する</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="drawer" id="drawer">
+      <a href="#concept" onclick="closeDrawer()">Concept</a>
+      <a href="#menu" onclick="closeDrawer()">Menu</a>
+      <a href="#voice" onclick="closeDrawer()">Voice</a>
+      <a href="#access" onclick="closeDrawer()">Access</a>
+      <a href="#reserve" class="drawer-reserve" onclick="closeDrawer()">予約する</a>
+    </div>
+  </header>
+
+  <!-- ① ヒーロー（数字・実績バッジ追加） -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-sub">Tokyo Beauty Salon</p>
+      <h1 class="hero-title">あなたの美しさを、<br>もっと輝かせる。</h1>
+      <p class="hero-body">
+        上質な技術と、心からのおもてなしで<br>
+        毎日をもっと自分らしく。
+      </p>
+      <!-- 実績バッジ -->
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-num">3,000<span class="stat-unit">名+</span></span>
+          <span class="stat-label">累計来店数</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num">92<span class="stat-unit">%</span></span>
+          <span class="stat-label">リピート率</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num">4.9<span class="stat-unit">/5.0</span></span>
+          <span class="stat-label">顧客満足度</span>
+        </div>
+      </div>
+      <a href="#reserve" class="btn-primary">無料カウンセリングを予約する</a>
+    </div>
+    <div class="hero-bg">
+      <div class="hero-circle"></div>
+    </div>
+  </section>
+
+  <!-- ② 初回限定オファーバナー -->
+  <div class="offer-banner">
+    <div class="offer-inner">
+      <p class="offer-tag">初回限定</p>
+      <p class="offer-text">カウンセリング無料 ＋ 全メニュー <strong>20% OFF</strong></p>
+      <p class="offer-deadline">＊2026年4月末まで</p>
+      <a href="#reserve" class="offer-btn">今すぐ予約する</a>
+    </div>
+  </div>
+
+  <!-- コンセプト -->
+  <section class="section concept" id="concept">
+    <div class="section-inner">
+      <p class="section-label">Concept</p>
+      <h2 class="section-title">「本当の美しさ」を<br>引き出すサロン</h2>
+      <p class="section-body">
+        LUMIÈREは、フランス語で「光」を意味します。<br>
+        お客様ひとりひとりの個性に寄り添い、<br>
+        内側から輝く美しさをお届けします。<br>
+        技術・素材・空間——すべてに妥協しないサロンです。
+      </p>
+      <div class="concept-cards">
+        <div class="concept-card">
+          <p class="concept-icon">✦</p>
+          <h3>丁寧なカウンセリング</h3>
+          <p>初回は60分のカウンセリングを無料で実施。お悩みや理想をじっくりお聞きします。</p>
+        </div>
+        <div class="concept-card">
+          <p class="concept-icon">✦</p>
+          <h3>厳選した素材</h3>
+          <p>肌・髪に優しいオーガニック成分を中心に、国内外の一流素材のみを使用しています。</p>
+        </div>
+        <div class="concept-card">
+          <p class="concept-icon">✦</p>
+          <h3>プライベート空間</h3>
+          <p>完全個室の落ち着いた空間で、周りを気にせずゆっくりとお過ごしいただけます。</p>
+        </div>
+      </div>
+      <!-- ② Concept末尾CTA -->
+      <div class="section-cta">
+        <a href="#reserve" class="btn-primary">まずは無料カウンセリングを予約する</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- メニュー（⑤ バッジ・時間・悩み文追加） -->
+  <section class="section menu" id="menu">
+    <div class="section-inner">
+      <p class="section-label">Menu</p>
+      <h2 class="section-title">メニュー</h2>
+      <div class="menu-grid">
+
+        <div class="menu-card">
+          <div class="menu-img menu-img-1">
+            <span class="menu-badge badge-popular">人気 No.1</span>
+          </div>
+          <div class="menu-body">
+            <div class="menu-meta">
+              <span class="menu-time">⏱ 約90分</span>
+            </div>
+            <h3>ヘアカラー</h3>
+            <p class="menu-target">📌 白髪・プリン・パサつきが気になる方へ</p>
+            <p>季節のトレンドカラーから、透明感あるハイライトまで幅広くご対応。施術後はツヤと発色の違いを実感いただけます。</p>
+            <p class="menu-price">¥8,000〜</p>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-img menu-img-2">
+            <span class="menu-badge badge-recommend">スタッフ おすすめ</span>
+          </div>
+          <div class="menu-body">
+            <div class="menu-meta">
+              <span class="menu-time">⏱ 約60分</span>
+            </div>
+            <h3>カット &amp; スタイリング</h3>
+            <p class="menu-target">📌 毎朝のスタイリングに時間がかかる方へ</p>
+            <p>骨格・顔型に合わせたデザインカットで、毎日のスタイリングが楽になります。扱いやすさを重視したカットが得意です。</p>
+            <p class="menu-price">¥6,000〜</p>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-img menu-img-3"></div>
+          <div class="menu-body">
+            <div class="menu-meta">
+              <span class="menu-time">⏱ 約75分</span>
+            </div>
+            <h3>フェイシャルトリートメント</h3>
+            <p class="menu-target">📌 くすみ・毛穴・乾燥が気になる方へ</p>
+            <p>美容成分をたっぷり浸透させる本格フェイシャルケア。施術後は肌のトーンアップと潤いの違いをすぐに感じていただけます。</p>
+            <p class="menu-price">¥12,000〜</p>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-img menu-img-4"></div>
+          <div class="menu-body">
+            <div class="menu-meta">
+              <span class="menu-time">⏱ 約45分</span>
+            </div>
+            <h3>ヘッドスパ</h3>
+            <p class="menu-target">📌 頭皮のかゆみ・抜け毛・疲れが気になる方へ</p>
+            <p>頭皮環境を整え、疲れた脳と体を深くリラックス。施術後は驚くほど頭が軽くなったと多くの方にご好評いただいています。</p>
+            <p class="menu-price">¥5,000〜</p>
+          </div>
+        </div>
+
+      </div>
+      <!-- ② Menu末尾CTA -->
+      <div class="section-cta">
+        <a href="#reserve" class="btn-primary">気になるメニューを予約する</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- お客様の声 -->
+  <section class="section voice" id="voice">
+    <div class="section-inner">
+      <p class="section-label">Voice</p>
+      <h2 class="section-title">お客様の声</h2>
+      <div class="voice-list">
+        <div class="voice-card">
+          <p class="voice-stars">★★★★★</p>
+          <p class="voice-text">「カウンセリングがとても丁寧で、初めてでも安心して任せられました。仕上がりも大満足です！」</p>
+          <p class="voice-name">30代・女性</p>
+        </div>
+        <div class="voice-card">
+          <p class="voice-stars">★★★★★</p>
+          <p class="voice-text">「個室なので周りを気にせずリラックスできました。ヘッドスパは特に最高で、また絶対来ます。」</p>
+          <p class="voice-name">20代・女性</p>
+        </div>
+        <div class="voice-card">
+          <p class="voice-stars">★★★★★</p>
+          <p class="voice-text">「カラーの発色がすごくきれいで、友達にもどこのサロン？と何度も聞かれました。通い続けたいです。」</p>
+          <p class="voice-name">40代・女性</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section access" id="access">
+    <div class="section-inner access-inner">
+      <div class="access-info">
+        <p class="section-label">Access</p>
+        <h2 class="section-title">アクセス</h2>
+        <ul class="access-list">
+          <li><span class="access-label">サロン名</span>LUMIÈRE Beauty Salon</li>
+          <li><span class="access-label">住所</span>東京都渋谷区神南1-2-3 ルミエールビル 3F</li>
+          <li><span class="access-label">電話</span>03-0000-0000</li>
+          <li><span class="access-label">営業時間</span>10:00〜20:00（最終受付 19:00）</li>
+          <li><span class="access-label">定休日</span>毎週火曜日</li>
+          <li><span class="access-label">アクセス</span>渋谷駅 徒歩5分</li>
+        </ul>
+      </div>
+      <div class="access-map">
+        <div class="map-placeholder">
+          <p>📍 MAP</p>
+          <p>渋谷駅 徒歩5分</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ④ 予約CTA（LINE追加 ＋ 問い合わせフォーム） -->
+  <section class="reserve" id="reserve">
+    <div class="reserve-inner">
+      <p class="section-label" style="color:#c9a96e;">Reserve</p>
+      <h2 class="reserve-title">まずは無料カウンセリングへ</h2>
+      <p class="reserve-body">
+        はじめての方も安心。<br>
+        お気軽にご予約ください。
+      </p>
+
+      <div class="reserve-btns">
+        <a href="tel:03-0000-0000" class="btn-primary">📞 電話で予約する</a>
+        <a href="https://lin.ee/xxxxxxx" class="btn-line" target="_blank" rel="noopener">💬 LINEで予約する</a>
+        <a href="https://airrsv.net/lumiere/calendar" class="btn-secondary" target="_blank" rel="noopener">🗓 WEBで予約する</a>
+      </div>
+
+      <div class="form-divider">
+        <span>またはお問い合わせフォームから</span>
+      </div>
+
+      <!-- 簡易お問い合わせフォーム -->
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">お名前 <span class="required">必須</span></label>
+            <input type="text" id="name" name="name" placeholder="山田 花子" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">電話番号 <span class="required">必須</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="090-0000-0000" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="menu">ご希望のメニュー</label>
+          <select id="menu-select" name="menu">
+            <option value="">選択してください</option>
+            <option>ヘアカラー</option>
+            <option>カット &amp; スタイリング</option>
+            <option>フェイシャルトリートメント</option>
+            <option>ヘッドスパ</option>
+            <option>その他・カウンセリングのみ</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">ご要望・ご質問（任意）</label>
+          <textarea id="message" name="message" rows="4" placeholder="気になることや、お悩みをお気軽にどうぞ。"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">送信する</button>
+      </form>
+
+      <!-- 送信後メッセージ -->
+      <p class="form-thanks" id="formThanks">
+        ✦ お問い合わせありがとうございます。<br>
+        2営業日以内にご連絡いたします。
+      </p>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <p class="footer-logo">LUMIÈRE</p>
+    <p class="footer-copy">&copy; 2026 LUMIÈRE Beauty Salon. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // ハンバーガーメニュー
+    const hamburger = document.getElementById('hamburger');
+    const drawer = document.getElementById('drawer');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      drawer.classList.toggle('open');
+    });
+
+    function closeDrawer() {
+      hamburger.classList.remove('open');
+      drawer.classList.remove('open');
+    }
+
+    // スクロール時にヘッダー背景を付ける
+    window.addEventListener('scroll', () => {
+      document.querySelector('.header').classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // フォーム送信処理
+    function handleSubmit(e) {
+      e.preventDefault();
+      e.target.style.display = 'none';
+      document.getElementById('formThanks').classList.add('visible');
+    }
+  </script>
+
+</body>
+</html>
